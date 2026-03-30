@@ -1,0 +1,1 @@
+Para rodar o Node: node .\nomedoarquivo.js
